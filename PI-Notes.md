@@ -17,4 +17,4 @@ To change mappings => first login to ESR
 
 
 For BELNR you could see the mapping 
-![image](https://github.com/user-attachments/assets/f52ca1f9-4293-4c36-8d40-2bac37e40cd8)
+
