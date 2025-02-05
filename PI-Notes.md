@@ -10,11 +10,11 @@ iDOC Segments where we see leading zeros is in segment eE1EKD02=> BELNR  ( some 
 
 If we want to remove leading zeros in middleware: now login into middleware PI:
 To change mappings => first login to ESR
-![image](https://github.com/user-attachments/assets/3351fb31-7ca0-4cf0-9afc-521936baf120)
-
-![image](https://github.com/user-attachments/assets/639ca5e4-c3b5-427f-b386-87f87b1d7469)
+![image](https://github.com/user-attachments/assets/a8e24b1d-8d0d-4020-be77-5910af639c9b)
 
 
 
-For BELNR you could see the mapping 
+
+
+
 
